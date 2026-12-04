@@ -32,6 +32,7 @@ cc_test(
     shard_count = 8,
     target_compatible_with = [
         "@platforms//os:linux",
+        "@platforms//os:osx",
     ],
     deps = [
         "//iamf/common:read_bit_buffer",
@@ -64,6 +65,7 @@ cc_test(
     shard_count = 4,
     target_compatible_with = [
         "@platforms//os:linux",
+        "@platforms//os:osx",
     ],
     deps = [
         "//iamf/common:write_bit_buffer",
@@ -97,6 +99,7 @@ cc_test(
     srcs = ["write_read_fuzz_test.cc"],
     target_compatible_with = [
         "@platforms//os:linux",
+        "@platforms//os:osx",
     ],
     deps = [
         "//iamf/common:read_bit_buffer",
